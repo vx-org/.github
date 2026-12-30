@@ -42,6 +42,14 @@ VX 提供统一入口。项目所需工具统一声明在 `vx.toml`（配合 `vx
 - **原生适配 AI Agent 与 MCP：** 在 MCP 服务器配置中用 `vx npx` / `vx uvx` 替代直接调用，避免因缺少运行时而阻塞；内置机器可读输出（`--json`、`--output-format toon`、`--compact`）与 [`llms.txt`](https://vx-org.github.io/vx/llms.txt)。
 - **声明式 Starlark Provider：** 内置 166 个以 `provider.star` 描述的工具 Provider，无需重新编译核心二进制即可扩展。
 
+## 一起决定未来的开发方向
+
+欢迎为你常用的项目点 Star。你的支持会帮助我们决定在哪些项目上投入更多开发时间和资源。
+
+欢迎在对应仓库提交 Issue，反馈问题、提出新功能建议，或分享真实的开发、CI 与 Agent 工作流需求。你的反馈能帮助我们不断完善 VX 生态。
+
+如果我们尚未支持你需要的运行时、工具或 Provider，欢迎随时[提交需求](https://github.com/vx-org/vx/issues)，告诉我们你的使用场景。
+
 ## 架构概览
 
 ```mermaid
