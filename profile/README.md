@@ -42,6 +42,18 @@ VX provides one entry point. Project requirements live in `vx.toml` (and reprodu
 - **AI-agent & MCP ready:** replace `npx` or `uvx` with `vx npx` / `vx uvx` in MCP server configs so agents never stall on missing runtimes; machine-readable outputs (`--json`, `--output-format toon`, `--compact`) and [`llms.txt`](https://vx-org.github.io/vx/llms.txt) are built in.
 - **Declarative Starlark Providers:** 166 built-in Providers defined in `provider.star` without recompiling the core binary.
 
+## Help shape our roadmap
+
+Star the projects you find most useful. Your stars help us decide where to
+invest more development time and resources.
+
+Open an issue in the relevant repository to report bugs, suggest features, or
+share the needs of your real development, CI, and agent workflows. Your
+feedback helps us improve the VX ecosystem.
+
+If we're missing support for a runtime, tool, or provider you need, tell us
+what to support next by [opening a request](https://github.com/vx-org/vx/issues).
+
 ## Architecture
 
 ```mermaid
